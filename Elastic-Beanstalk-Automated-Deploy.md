@@ -1,4 +1,10 @@
-Example deployment workflow for elastic beanstalk
+Example deployment workflow for elastic beanstalk. Create a workflow called deploy.yml, and write the action to look like the following. 
+To deploy
+ - Create a tag eg, v1, v2, etc
+
+Caveats
+ - Version label is currently hardcoded in the deploy workflow, and will need to be updated manually, this is not ideal, and I will look into fixing later
+
 ```
 name: Deploy
 on:
